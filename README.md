@@ -1,59 +1,181 @@
-# AngularEnterpriseStore
+# 🛒 Angular Enterprise Store
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.0.6.
+A modern enterprise e-commerce application built with **Angular 22**, following enterprise architecture and best practices.
 
-## Development server
+---
 
-To start a local development server, run:
+## 🚀 Project Overview
+
+Angular Enterprise Store is a portfolio project that demonstrates how large-scale Angular applications are built in enterprise environments.
+
+The project focuses on:
+
+- Enterprise folder structure
+- Standalone Components
+- Angular Material
+- Responsive Layout
+- Reusable Components
+- Service Layer
+- Clean Architecture
+- Git Feature Branch Workflow
+
+---
+
+## ✨ Current Features
+
+### Sprint 1
+
+- ✅ Enterprise Application Shell
+- ✅ Responsive Sidebar Navigation
+- ✅ Header Toolbar
+- ✅ Dashboard Layout
+- ✅ Reusable Stats Card Component
+- ✅ Dashboard Service
+- ✅ TypeScript Interfaces
+- ✅ Angular Material UI
+- ✅ Feature Branch Workflow
+
+---
+
+## 🛠 Tech Stack
+
+| Technology | Version |
+|------------|----------|
+| Angular | 22 |
+| TypeScript | Latest |
+| Angular Material | Latest |
+| RxJS | Latest |
+| SCSS | Yes |
+| Standalone Components | ✅ |
+| Signals | Planned |
+| SSR | Enabled |
+| Jest | Planned |
+
+---
+
+## 📁 Project Structure
+
+```text
+src/
+ ├── app/
+ │    ├── core/
+ │    ├── features/
+ │    ├── layouts/
+ │    ├── shared/
+ │    └── app.routes.ts
+ │
+ ├── assets/
+ └── styles/
+```
+
+---
+
+## 🚀 Getting Started
+
+Clone the repository
+
+```bash
+git clone https://github.com/sripal0131/angular-enterprise-store.git
+```
+
+Navigate to the project
+
+```bash
+cd angular-enterprise-store
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Run the application
 
 ```bash
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Open:
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
+```
+http://localhost:4200
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+---
 
-```bash
-ng generate --help
-```
+## 📌 Roadmap
 
-## Building
+### Sprint 1
+- ✅ Application Shell
+- ✅ Dashboard
+- ✅ Reusable Statistics Cards
 
-To build the project run:
+### Sprint 2
+- ⏳ Authentication
 
-```bash
-ng build
-```
+### Sprint 3
+- ⏳ Product Catalog
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+### Sprint 4
+- ⏳ Product Details
 
-## Running unit tests
+### Sprint 5
+- ⏳ Shopping Cart
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+### Sprint 6
+- ⏳ Orders Module
 
-```bash
-ng test
-```
+### Sprint 7
+- ⏳ User Profile
 
-## Running end-to-end tests
+### Sprint 8
+- ⏳ Performance & SSR
 
-For end-to-end (e2e) testing, run:
+### Sprint 9
+- ⏳ Unit Testing
 
-```bash
-ng e2e
-```
+### Sprint 10
+- ⏳ CI/CD with GitHub Actions
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+---
 
-## Additional Resources
+## 📸 Application Preview
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+### Dashboard
+
+![Dashboard](docs/images/dashboard.png)
+
+---
+
+## 📖 Learning Objectives
+
+This project is being developed to demonstrate enterprise Angular development practices including:
+
+- Component Architecture
+- Dependency Injection
+- Routing
+- Angular Material
+- Responsive Design
+- Clean Code
+- Git Workflow
+- Pull Requests
+- Enterprise Folder Structure
+
+---
+
+## 👨‍💻 Author
+
+**Sripal A**
+
+Senior Frontend Engineer
+
+GitHub:
+https://github.com/sripal0131
+
+LinkedIn:
+(Add your LinkedIn profile link here)
+
+---
+
+⭐ If you like this project, feel free to star the repository.
