@@ -2,25 +2,22 @@
 
 <div class="dashboard-cards">
 
-  <mat-card>
-    <mat-card-title>Products</mat-card-title>
-    <mat-card-content>
-      <h1>120</h1>
-    </mat-card-content>
-  </mat-card>
+  <app-stats-card
+      title="Products"
+      icon="inventory_2"
+      [count]="stats?.products ?? 0">
+  </app-stats-card>
 
-  <mat-card>
-    <mat-card-title>Orders</mat-card-title>
-    <mat-card-content>
-      <h1>35</h1>
-    </mat-card-content>
-  </mat-card>
+  <app-stats-card
+      title="Orders"
+      icon="shopping_cart"
+      [count]="stats?.orders ?? 0">
+  </app-stats-card>
 
-  <mat-card>
-    <mat-card-title>Customers</mat-card-title>
-    <mat-card-content>
-      <h1>52</h1>
-    </mat-card-content>
-  </mat-card>
+  <app-stats-card
+      title="Customers"
+      icon="groups"
+      [count]="stats?.customers ?? 0">
+  </app-stats-card>
 
 </div>
