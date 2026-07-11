@@ -1,8 +1,9 @@
 import { Component } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-
 import { MatToolbarModule } from '@angular/material/toolbar';
 import { MatSidenavModule } from '@angular/material/sidenav';
+import { Sidebar } from '../sidebar/sidebar';
+import { Header } from '../header/header';
 
 @Component({
   selector: 'app-main-layout',
@@ -10,7 +11,9 @@ import { MatSidenavModule } from '@angular/material/sidenav';
   imports: [
     RouterOutlet,
     MatToolbarModule,
-    MatSidenavModule
+    MatSidenavModule,
+    Sidebar,
+    Header
   ],
   templateUrl: './main-layout.html',
   styleUrl: './main-layout.scss'
