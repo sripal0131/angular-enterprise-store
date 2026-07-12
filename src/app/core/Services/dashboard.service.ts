@@ -34,4 +34,14 @@ export class DashboardService {
       ]
     });
   }
+  getMonthlySales() {
+    return of([
+      { month: 'Jan', revenue: 125000 },
+      { month: 'Feb', revenue: 142000 },
+      { month: 'Mar', revenue: 118000 },
+      { month: 'Apr', revenue: 165000 },
+      { month: 'May', revenue: 181000 },
+      { month: 'Jun', revenue: 172000 }
+    ]);
+  }
 }

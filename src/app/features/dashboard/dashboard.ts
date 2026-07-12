@@ -6,6 +6,7 @@ import { StatsCard } from '../../shared/components/stats-card/stats-card';
 import { MatTableModule } from '@angular/material/table';
 import { MatChipsModule } from '@angular/material/chips';
 import { NgClass, CurrencyPipe } from '@angular/common';
+import { SalesChart } from '../../shared/components/sales-chart/sales-chart';
 @Component({
   selector: 'app-dashboard',
   imports: [MatCardModule,
@@ -13,7 +14,8 @@ import { NgClass, CurrencyPipe } from '@angular/common';
     MatTableModule,
     CurrencyPipe,
     NgClass,
-    StatsCard],
+    StatsCard,
+    SalesChart],
   templateUrl: './dashboard.html',
   styleUrl: './dashboard.scss',
 })
