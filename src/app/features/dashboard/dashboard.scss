@@ -15,3 +15,41 @@
     grid-template-columns: 1fr;
   }
 }
+table {
+  width: 100%;
+  margin-top: 24px;
+}
+
+h2 {
+  margin-top: 32px;
+  margin-bottom: 16px;
+}
+
+.mat-mdc-header-row {
+  font-weight: 600;
+}
+.recent-orders-card {
+  margin-top: 30px;
+}
+
+table {
+  width: 100%;
+}
+
+.delivered {
+  background: #d4edda !important;
+  color: #155724 !important;
+}
+
+.processing {
+  background: #fff3cd !important;
+  color: #856404 !important;
+}
+
+.pending {
+  background: #f8d7da !important;
+  color: #721c24 !important;
+}
+.mat-mdc-row:hover {
+  background: #f5f5f5;
+}
